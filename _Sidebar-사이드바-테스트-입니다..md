@@ -46,7 +46,7 @@ Feature Branch Naming Rule
 스프린트 6
 스프린트 7
 스프린트 8
-🧨 Daily Scrum
+##🧨 Daily Scrum
 0810
 0811
 0812
@@ -63,7 +63,7 @@ Feature Branch Naming Rule
 
 0826
 
-##[0830](https://github.com/roundbishop/pr_test/wiki/%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B0%941)
+[0830](https://github.com/roundbishop/pr_test/wiki/%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B0%941)
 
 
 
