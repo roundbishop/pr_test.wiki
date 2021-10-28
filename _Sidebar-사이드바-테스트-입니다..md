@@ -46,7 +46,9 @@ Feature Branch Naming Rule
 스프린트 6
 스프린트 7
 스프린트 8
+
 ##🧨 Daily Scrum
+
 0810
 0811
 0812
