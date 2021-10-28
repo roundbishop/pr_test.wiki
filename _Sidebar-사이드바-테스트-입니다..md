@@ -1,6 +1,6 @@
 :house: Home
 
-:earth_asia: 6팀의 팀활동 방법
+:earth_asia: 6팀의 팀활동 방법 
 
 🎨 왜 기존 배민 문방구에서 새로운 UI UX를 기획하게 되었나요?
 
@@ -62,8 +62,8 @@ Feature Branch Naming Rule
 0825
 
 0826
-0827
-0830
+0827 (https://github.com/roundbishop/pr_test/wiki/%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B0%941)
+[0830](https://github.com/roundbishop/pr_test/wiki/%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B0%941)
 
 
 
