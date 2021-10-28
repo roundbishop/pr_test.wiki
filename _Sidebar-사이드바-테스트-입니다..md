@@ -1,5 +1,59 @@
-##페이지링크1
-
-##페이지링크2
-
-##페이지링크3
+:house: Home
+:earth_asia: 6팀의 팀활동 방법
+🎨 왜 기존 배민 문방구에서 새로운 UI UX를 기획하게 되었나요?
+📘 개발 문서
+8월 25일부터 시작된 웹사이트 성능 최적화 여정(1차)
+사용자 인증 프로세스(로그인, 로그아웃, 토큰 갱신 로직)
+React Router 패키지와 관련된 4명의 선원들의 고찰
+왜 상태 관리를 Context API와 useReducer만을 사용했나요?
+인프라 구성
+custom styled components 개발기
+자동 배포 프로세스
+ERD
+API 명세
+Router 메뉴얼
+📕 이슈 관리
+BackLog
+Burn Up Chart
+:point_up: 규칙
+Ground Rule
+Naming Convention
+Commit Rule
+Feature Branch Naming Rule
+:shipit: 회고
+스프린트 1
+스프린트 2
+스프린트 3
+스프린트 4
+스프린트 5
+스프린트 6
+스프린트 7
+스프린트 8
+마지막 팀 회고
+📗 스프린트 회의
+스프린트 1
+스프린트 2
+스프린트 3
+스프린트 4
+스프린트 5
+스프린트 6
+스프린트 7
+스프린트 8
+🧨 Daily Scrum
+0810
+0811
+0812
+0813
+0817
+0818
+0819
+0820
+0823
+0824
+0825
+0826
+0827
+0830
+0831
+🍨 기타
+0819 페어 후기
