@@ -1,10 +1,17 @@
 :house: Home
+
 :earth_asia: 6팀의 팀활동 방법
+
 🎨 왜 기존 배민 문방구에서 새로운 UI UX를 기획하게 되었나요?
+
 📘 개발 문서
+
 8월 25일부터 시작된 웹사이트 성능 최적화 여정(1차)
+
 사용자 인증 프로세스(로그인, 로그아웃, 토큰 갱신 로직)
+
 React Router 패키지와 관련된 4명의 선원들의 고찰
+
 왜 상태 관리를 Context API와 useReducer만을 사용했나요?
 인프라 구성
 custom styled components 개발기
@@ -49,11 +56,21 @@ Feature Branch Naming Rule
 0819
 0820
 0823
+
 0824
+
 0825
+
 0826
 0827
 0830
+
+
+
+
 0831
+
 🍨 기타
+
 0819 페어 후기
+
