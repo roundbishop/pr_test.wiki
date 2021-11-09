@@ -95,7 +95,7 @@ Feature Branch Naming Rule
 
 #### :earth_asia: hello 
 <!-- TABLE OF CONTENTS -->
-<details >
+<details style="padding-left:20px">
   <summary>Table of Contents</summary>
   <ol style="text-indent: 20px">
     <li>
