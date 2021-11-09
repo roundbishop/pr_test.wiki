@@ -93,9 +93,15 @@ Feature Branch Naming Rule
   </ol>
 </details>
 
+<style>
+#test {
+    padding-left:20px;
+}
+</style>
+
 #### :earth_asia: hello 
 <!-- TABLE OF CONTENTS -->
-<div style="padding-left:20px">
+<div id="test">
 <details>
   <summary>Table of Contents</summary>
   <ol style="text-indent: 20px">
