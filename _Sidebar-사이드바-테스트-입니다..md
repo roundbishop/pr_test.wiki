@@ -93,7 +93,7 @@ Feature Branch Naming Rule
   </ol>
 </details>
 
-> <!-- TABLE OF CONTENTS -->
+<!-- TABLE OF CONTENTS -->
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -118,4 +118,3 @@ Feature Branch Naming Rule
     <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
->
