@@ -100,7 +100,7 @@ Feature Branch Naming Rule
 </style>
 
 #### :earth_asia: hello 
-<!-- TABLE OF CONTENTS -->
+<!-- API documents -->
 <details>
   <summary>Table of Contents</summary>
   <ol>
