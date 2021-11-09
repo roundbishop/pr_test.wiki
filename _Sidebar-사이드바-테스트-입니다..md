@@ -102,7 +102,7 @@ Feature Branch Naming Rule
 #### :earth_asia: hello 
 <!-- API documents -->
 <details>
-  <summary>Table of Contents</summary>
+  <summary>API Documents</summary>
   <ol>
     <li>
       <a href="#about-the-project">About The Project</a>
