@@ -96,12 +96,6 @@ Feature Branch Naming Rule
   </ol>
 </details>
 
-<style>
-#test {
-    padding-left:20px;
-}
-</style>
-
 #### :earth_asia: hello 
 <!-- API documents -->
 <details style="text-indent: 20px">
