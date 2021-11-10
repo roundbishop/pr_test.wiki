@@ -104,7 +104,7 @@ Feature Branch Naming Rule
 
 #### :earth_asia: hello 
 <!-- API documents -->
-<details>
+<details style="text-indent: 20px">
   <summary>API Documents</summary>
   <ul>
     <li>
